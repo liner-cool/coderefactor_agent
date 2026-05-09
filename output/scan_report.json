@@ -1,0 +1,754 @@
+{
+  "summary": {
+    "total_files": 5,
+    "total_lines": 1617,
+    "total_findings": 81,
+    "scan_duration_seconds": 0.07664227485656738,
+    "risk_score": 12.86913580246912
+  },
+  "findings_by_priority": {
+    "critical": 0,
+    "high": 11,
+    "medium": 4,
+    "low": 66
+  },
+  "findings_by_type": {
+    "code_smell": 78,
+    "architecture_issue": 1,
+    "security_vulnerability": 0,
+    "performance_issue": 1,
+    "documentation_missing": 0,
+    "test_coverage_low": 1
+  },
+  "details": [
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "1-50",
+      "type": "architecture_issue",
+      "priority": "high",
+      "description": "模块间循环依赖检测",
+      "suggestion": "重构模块依赖关系，使用依赖注入模式解耦",
+      "confidence": 0.92
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "100-200",
+      "type": "performance_issue",
+      "priority": "medium",
+      "description": "O(n²) 时间复杂度算法可优化",
+      "suggestion": "使用哈希表优化查找操作，将复杂度降至 O(n)",
+      "confidence": 0.87
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "1-1000",
+      "type": "test_coverage_low",
+      "priority": "medium",
+      "description": "核心模块测试覆盖率低于 50%",
+      "suggestion": "优先补充边界条件测试和异常路径测试",
+      "confidence": 0.95
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "93-93",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"🔍 开始扫描代码库: {repo_path}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "94-94",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"📁 发现 {len(all_files)} 个源文件\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "100-100",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"📊 代码总行数: {total_lines:,}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "101-101",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"🧠 加载到 MiMo 上下文窗口进行全量分析...\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "116-116",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"✅ 扫描完成！发现 {len(findings)} 个技术债项\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "117-117",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"⏱️  扫描耗时: {duration:.2f} 秒\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "154-154",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "155-155",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"⚠️  无法读取文件 {file_path}: {e}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "218-218",
+      "type": "code_smell",
+      "priority": "medium",
+      "description": "TODO/FIXME 注释: r'todo|fixme|xxx': ('TODO/FIXME 注释', Priority.MEDI",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "221-221",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "无意义断言: r'assert.*True': ('无意义断言', Priority.LOW),",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "242-242",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "243-243",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "空 pass 语句: pass",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/analyzer_agent.py",
+      "lines": "297-297",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"📄 扫描报告已生成: {output_path}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "69-69",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"🚀 CodeRefactor Orchestrator 初始化完成\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "70-70",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   📁 目标仓库: {repo_path}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "71-71",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   🌿 工作分支: {working_branch}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "72-72",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   🧠 AI 引擎: MiMo-V2.5-Pro (100万上下文)\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "91-91",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n\" + \"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "92-92",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"🔄 开始执行完整代码重构工作流\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "93-93",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "101-101",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n📦 阶段 1/5: 代码扫描与分析\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "102-102",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"-\" * 50)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "113-113",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n📋 阶段 2/5: 生成重构计划\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "114-114",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"-\" * 50)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "126-126",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   📝 计划 ID: {refactor_plan.plan_id}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "127-127",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   📊 复杂度: {refactor_plan.estimated_complex",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "128-128",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   🔧 变更数: {len(refactor_plan.changes)}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "133-133",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n⚙️  阶段 3/5: 执行代码重构\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "134-134",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"-\" * 50)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "141-141",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   ✅ 已应用变更: {refactor_result.changes_appli",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "142-142",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   ❌ 问题数: {len(refactor_result.issues_foun",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "149-149",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n🧪 阶段 4/5: 生成测试用例\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "150-150",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"-\" * 50)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "162-162",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n✅ 阶段 5/5: 运行验证测试\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "163-163",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"-\" * 50)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "269-269",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n\" + \"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "270-270",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"📄 工作流报告已生成: output/workflow_report.md\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "271-271",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "275-275",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n🔀 自动创建 Pull Request...\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "289-289",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   ✅ PR 信息已保存: output/pr_info.json\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "290-290",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"   📝 标题: {pr_info['title']}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "318-318",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n\" + \"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "320-320",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"🎉 工作流执行成功！所有验证通过！\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "322-322",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"⚠️  工作流完成，但需要人工审核验证结果\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/orchestrator.py",
+      "lines": "323-323",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"=\"*70)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "175-175",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "213-213",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "无意义断言: modified_code=\"\\\"\\\"\\\"单元测试 - 自动生成\\n\\n基于 MiMo 分析生成的测",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "253-253",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "334-334",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(message)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "341-341",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"📄 重构日志已保存: {output_path}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "355-355",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n\" + \"=\"*60)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "356-356",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"📝 PR 描述:\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "357-357",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"=\"*60)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/refactor_agent.py",
+      "lines": "358-358",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(refactor_result.pr_description)",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "91-91",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"🧪 开始生成测试用例\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "92-92",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"📋 基于 {len(refactor_result.plan.changes)} 个",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "111-111",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"  ✅ 生成测试: {test_name} -> {test_file}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "124-124",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"✅ 共生成 {len(test_cases)} 个测试用例\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "172-172",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "空 pass 语句: pass",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "173-173",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "184-184",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "空 pass 语句: pass",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "193-193",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: with pytest.raises(Exception):",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "231-231",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "287-287",
+      "type": "code_smell",
+      "priority": "medium",
+      "description": "TODO/FIXME 注释: # TODO: 实现功能",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "288-288",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "空 pass 语句: pass",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "299-299",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "309-309",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n🧪 开始运行测试套件\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "324-324",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"  运行: {test_case.name}...\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "332-332",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"    ✅ 通过 ({result.duration:.3f}s)\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "335-335",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"    ❌ 失败: {result.error_message}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "337-337",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except Exception as e:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "413-413",
+      "type": "code_smell",
+      "priority": "high",
+      "description": "空异常捕获: except subprocess.TimeoutExpired:",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "435-435",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n🚦 质量门禁检查:\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "439-439",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"  {name}: {status}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "447-447",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\n🔄 运行 CI 流水线\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "460-460",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(\"\\nCI 流水线执行状态:\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "462-462",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"  [{status}] {step}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    },
+    {
+      "file": "src/validator_agent.py",
+      "lines": "522-522",
+      "type": "code_smell",
+      "priority": "low",
+      "description": "调试代码残留: print(f\"\\n📄 验证报告已生成: {output_path}\")",
+      "suggestion": "检查并移除/修复该行代码",
+      "confidence": 0.8
+    }
+  ]
+}
